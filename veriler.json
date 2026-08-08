@@ -1,0 +1,390 @@
+{
+  "versiyon": "2026-07-01",
+  "aciklama": "2026 Temmuz maaş katsayısı ve ilgili ücret bilgileri eklendi.",
+  "katsayilar": [
+    {
+      "baslangic": "2026-07-01",
+      "aylikKatsayi": 1.575512,
+      "yanOdeme": 0.499649,
+      "tabanAylik": 25.794915,
+      "brutAsgariUcret": 33030.0,
+      "netAsgariUcret": 28075.5
+    },
+    {
+      "baslangic": "2026-01-01",
+      "aylikKatsayi": 1.387871,
+      "yanOdeme": 0.440141,
+      "tabanAylik": 22.722793,
+      "brutAsgariUcret": 33030.0,
+      "netAsgariUcret": 28075.5
+    },
+    {
+      "baslangic": "2025-07-01",
+      "aylikKatsayi": 1.170211,
+      "yanOdeme": 0.371113,
+      "tabanAylik": 18.316014,
+      "brutAsgariUcret": 26005.5,
+      "netAsgariUcret": 22104.67
+    },
+    {
+      "baslangic": "2025-01-01",
+      "aylikKatsayi": 1.012556,
+      "yanOdeme": 0.321115,
+      "tabanAylik": 15.84842,
+      "brutAsgariUcret": 26005.5,
+      "netAsgariUcret": 22104.67
+    },
+    {
+      "baslangic": "2024-07-01",
+      "aylikKatsayi": 0.907796,
+      "yanOdeme": 0.287892,
+      "tabanAylik": 14.208727,
+      "brutAsgariUcret": 20002.5,
+      "netAsgariUcret": 17002.12
+    },
+    {
+      "baslangic": "2024-01-01",
+      "aylikKatsayi": 0.760871,
+      "yanOdeme": 0.241297,
+      "tabanAylik": 11.909083,
+      "brutAsgariUcret": 20002.5,
+      "netAsgariUcret": 17002.12
+    },
+    {
+      "baslangic": "2023-07-01",
+      "aylikKatsayi": 0.509796,
+      "yanOdeme": 0.161673,
+      "tabanAylik": 7.979285,
+      "brutAsgariUcret": 13414.5,
+      "netAsgariUcret": 11402.32
+    },
+    {
+      "baslangic": "2023-01-01",
+      "aylikKatsayi": 0.433684,
+      "yanOdeme": 0.137535,
+      "tabanAylik": 6.787992,
+      "brutAsgariUcret": 10008.0,
+      "netAsgariUcret": 8506.8
+    },
+    {
+      "baslangic": "2022-07-01",
+      "aylikKatsayi": 0.333603,
+      "yanOdeme": 0.105796,
+      "tabanAylik": 5.221532,
+      "brutAsgariUcret": 6471.0,
+      "netAsgariUcret": 5500.35
+    },
+    {
+      "baslangic": "2022-01-01",
+      "aylikKatsayi": 0.235445,
+      "yanOdeme": 0.074667,
+      "tabanAylik": 3.68518,
+      "brutAsgariUcret": 5004.0,
+      "netAsgariUcret": 4253.4
+    },
+    {
+      "baslangic": "2021-07-01",
+      "aylikKatsayi": 0.179797,
+      "yanOdeme": 0.057019,
+      "tabanAylik": 2.814188,
+      "brutAsgariUcret": 3577.5,
+      "netAsgariUcret": 2825.9
+    },
+    {
+      "baslangic": "2021-01-01",
+      "aylikKatsayi": 0.165786,
+      "yanOdeme": 0.052576,
+      "tabanAylik": 2.594917,
+      "brutAsgariUcret": 3577.5,
+      "netAsgariUcret": 2825.9
+    },
+    {
+      "baslangic": "2020-07-01",
+      "aylikKatsayi": 0.154461,
+      "yanOdeme": 0.048985,
+      "tabanAylik": 2.417699,
+      "brutAsgariUcret": 2943.0,
+      "netAsgariUcret": 2324.71
+    },
+    {
+      "baslangic": "2020-01-01",
+      "aylikKatsayi": 0.146061,
+      "yanOdeme": 0.046321,
+      "tabanAylik": 2.28624,
+      "brutAsgariUcret": 2943.0,
+      "netAsgariUcret": 2324.71
+    },
+    {
+      "baslangic": "2019-07-01",
+      "aylikKatsayi": 0.138459,
+      "yanOdeme": 0.04391,
+      "tabanAylik": 2.16725,
+      "brutAsgariUcret": 2558.4,
+      "netAsgariUcret": 2020.9
+    },
+    {
+      "baslangic": "2019-01-01",
+      "aylikKatsayi": 0.130597,
+      "yanOdeme": 0.041416,
+      "tabanAylik": 2.04419,
+      "brutAsgariUcret": 2558.4,
+      "netAsgariUcret": 2020.9
+    },
+    {
+      "baslangic": "2018-07-01",
+      "aylikKatsayi": 0.11794,
+      "yanOdeme": 0.037402,
+      "tabanAylik": 1.8461,
+      "brutAsgariUcret": 2029.5,
+      "netAsgariUcret": 1603.12
+    },
+    {
+      "baslangic": "2018-01-01",
+      "aylikKatsayi": 0.10855,
+      "yanOdeme": 0.034424,
+      "tabanAylik": 1.69912,
+      "brutAsgariUcret": 2029.5,
+      "netAsgariUcret": 1603.12
+    },
+    {
+      "baslangic": "2017-07-01",
+      "aylikKatsayi": 0.102706,
+      "yanOdeme": 0.03257,
+      "tabanAylik": 1.60765,
+      "brutAsgariUcret": 1777.5,
+      "netAsgariUcret": 1404.06
+    },
+    {
+      "baslangic": "2017-01-01",
+      "aylikKatsayi": 0.096058,
+      "yanOdeme": 0.030462,
+      "tabanAylik": 1.5036,
+      "brutAsgariUcret": 1777.5,
+      "netAsgariUcret": 1404.06
+    },
+    {
+      "baslangic": "2016-07-01",
+      "aylikKatsayi": 0.093259,
+      "yanOdeme": 0.029574,
+      "tabanAylik": 1.4598,
+      "brutAsgariUcret": 1647.0,
+      "netAsgariUcret": 1300.99
+    },
+    {
+      "baslangic": "2016-01-01",
+      "aylikKatsayi": 0.088817,
+      "yanOdeme": 0.028165,
+      "tabanAylik": 1.39028,
+      "brutAsgariUcret": 1647.0,
+      "netAsgariUcret": 1300.99
+    },
+    {
+      "baslangic": "2015-07-01",
+      "aylikKatsayi": 0.083084,
+      "yanOdeme": 0.026347,
+      "tabanAylik": 1.30054,
+      "brutAsgariUcret": 1273.5,
+      "netAsgariUcret": 1000.54
+    },
+    {
+      "baslangic": "2015-01-01",
+      "aylikKatsayi": 0.079308,
+      "yanOdeme": 0.025149,
+      "tabanAylik": 1.24144,
+      "brutAsgariUcret": 1201.5,
+      "netAsgariUcret": 949.07
+    },
+    {
+      "baslangic": "2014-07-01",
+      "aylikKatsayi": 0.076998,
+      "yanOdeme": 0.024416,
+      "tabanAylik": 1.20527,
+      "brutAsgariUcret": 1134.0,
+      "netAsgariUcret": 891.03
+    },
+    {
+      "baslangic": "2014-01-01",
+      "aylikKatsayi": 0.076998,
+      "yanOdeme": 0.024416,
+      "tabanAylik": 1.20527,
+      "brutAsgariUcret": 1071.0,
+      "netAsgariUcret": 846.0
+    },
+    {
+      "baslangic": "2013-07-01",
+      "aylikKatsayi": 0.076791,
+      "yanOdeme": 0.02435,
+      "tabanAylik": 1.0275,
+      "brutAsgariUcret": 1021.5,
+      "netAsgariUcret": 803.68
+    },
+    {
+      "baslangic": "2013-01-01",
+      "aylikKatsayi": 0.073837,
+      "yanOdeme": 0.0234128,
+      "tabanAylik": 0.98798,
+      "brutAsgariUcret": 978.6,
+      "netAsgariUcret": 773.01
+    },
+    {
+      "baslangic": "2012-07-01",
+      "aylikKatsayi": 0.071589,
+      "yanOdeme": 0.0227,
+      "tabanAylik": 0.9579,
+      "brutAsgariUcret": 940.5,
+      "netAsgariUcret": 739.8
+    },
+    {
+      "baslangic": "2012-01-01",
+      "aylikKatsayi": 0.068835,
+      "yanOdeme": 0.021827,
+      "tabanAylik": 0.92105,
+      "brutAsgariUcret": 886.5,
+      "netAsgariUcret": 701.14
+    },
+    {
+      "baslangic": "2011-07-01",
+      "aylikKatsayi": 0.06446,
+      "yanOdeme": 0.02044,
+      "tabanAylik": 0.86251,
+      "brutAsgariUcret": 837.0,
+      "netAsgariUcret": 658.95
+    },
+    {
+      "baslangic": "2011-01-01",
+      "aylikKatsayi": 0.061954,
+      "yanOdeme": 0.019638,
+      "tabanAylik": 0.82656,
+      "brutAsgariUcret": 796.5,
+      "netAsgariUcret": 629.96
+    },
+    {
+      "baslangic": "2010-07-01",
+      "aylikKatsayi": 0.059445,
+      "yanOdeme": 0.018843,
+      "tabanAylik": 0.7931,
+      "brutAsgariUcret": 760.5,
+      "netAsgariUcret": 599.12
+    },
+    {
+      "baslangic": "2010-01-01",
+      "aylikKatsayi": 0.057383,
+      "yanOdeme": 0.01819,
+      "tabanAylik": 0.76293,
+      "brutAsgariUcret": 729.0,
+      "netAsgariUcret": 576.57
+    },
+    {
+      "baslangic": "2009-07-01",
+      "aylikKatsayi": 0.05592,
+      "yanOdeme": 0.01773,
+      "tabanAylik": 0.74348,
+      "brutAsgariUcret": 693.0,
+      "netAsgariUcret": 546.48
+    },
+    {
+      "baslangic": "2009-01-01",
+      "aylikKatsayi": 0.053505,
+      "yanOdeme": 0.016965,
+      "tabanAylik": 0.7084,
+      "brutAsgariUcret": 666.0,
+      "netAsgariUcret": 527.13
+    },
+    {
+      "baslangic": "2008-07-01",
+      "aylikKatsayi": 0.051448,
+      "yanOdeme": 0.016313,
+      "tabanAylik": 0.6812,
+      "brutAsgariUcret": 638.7,
+      "netAsgariUcret": 503.26
+    },
+    {
+      "baslangic": "2008-01-01",
+      "aylikKatsayi": 0.049486,
+      "yanOdeme": 0.01569,
+      "tabanAylik": 0.65283,
+      "brutAsgariUcret": 608.4,
+      "netAsgariUcret": 481.55
+    },
+    {
+      "baslangic": "2007-07-01",
+      "aylikKatsayi": 0.04835,
+      "yanOdeme": 0.01533,
+      "tabanAylik": 0.62804,
+      "brutAsgariUcret": 585.0,
+      "netAsgariUcret": 419.15
+    },
+    {
+      "baslangic": "2007-01-01",
+      "aylikKatsayi": 0.046985,
+      "yanOdeme": 0.0149,
+      "tabanAylik": 0.59812,
+      "brutAsgariUcret": 562.5,
+      "netAsgariUcret": 403.02
+    },
+    {
+      "baslangic": "2006-07-01",
+      "aylikKatsayi": 0.04475,
+      "yanOdeme": 0.01419,
+      "tabanAylik": 0.55983,
+      "brutAsgariUcret": 531.0,
+      "netAsgariUcret": 380.46
+    },
+    {
+      "baslangic": "2006-01-01",
+      "aylikKatsayi": 0.04265,
+      "yanOdeme": 0.01353,
+      "tabanAylik": 0.53377,
+      "brutAsgariUcret": 531.0,
+      "netAsgariUcret": 380.46
+    },
+    {
+      "baslangic": "2005-07-01",
+      "aylikKatsayi": 0.0416,
+      "yanOdeme": 0.0132,
+      "tabanAylik": 0.52075,
+      "brutAsgariUcret": 488.7,
+      "netAsgariUcret": 350.15
+    },
+    {
+      "baslangic": "2005-01-01",
+      "aylikKatsayi": 0.0401,
+      "yanOdeme": 0.0126,
+      "tabanAylik": 0.486,
+      "brutAsgariUcret": 488.7,
+      "netAsgariUcret": 350.15
+    },
+    {
+      "baslangic": "2004-07-01",
+      "aylikKatsayi": 0.03861,
+      "yanOdeme": 0.01224,
+      "tabanAylik": 0.45505,
+      "brutAsgariUcret": 444.15,
+      "netAsgariUcret": 318.233
+    },
+    {
+      "baslangic": "2004-01-01",
+      "aylikKatsayi": 0.03642,
+      "yanOdeme": 0.01155,
+      "tabanAylik": 0.42925,
+      "brutAsgariUcret": 423.0,
+      "netAsgariUcret": 303.079
+    },
+    {
+      "baslangic": "2003-07-01",
+      "aylikKatsayi": 0.0343,
+      "yanOdeme": 0.010885,
+      "tabanAylik": 0.39525,
+      "brutAsgariUcret": 306.0,
+      "netAsgariUcret": 225.999
+    },
+    {
+      "baslangic": "2003-01-01",
+      "aylikKatsayi": 0.0343,
+      "yanOdeme": 0.010885,
+      "tabanAylik": 0.32925,
+      "brutAsgariUcret": 306.0,
+      "netAsgariUcret": 225.999
+    }
+  ]
+}
